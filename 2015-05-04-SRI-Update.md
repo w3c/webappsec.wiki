@@ -5,6 +5,8 @@
 * We now require CORS loads or same-origin for a resource to be eligible for integrity checks. The concepts of "publicly cachable and CORS-enabled" are gone from the spec.
 * Reporting via CSP has been removed but error events are now always triggered.
 * Authors can specify more than one hash of the same strength and a sub-resource will be loaded if it matches one of them.
+* MIME types are no longer checked and global options have been removed from the metadata format.
+* Per-hash options are possible but none will be defined in v1.
 
 ## Outstanding issues
 
