@@ -10,6 +10,8 @@
 
 ## Outstanding issues
 
+From the full list of [open issues for v1](https://github.com/w3c/webappsec/milestones/SRI-v1-LC), these issues need attention:
+
 * Should HTTP headers disqualify resources from getting integrity checked? [#305](https://github.com/w3c/webappsec/issues/305)
 * Clarify how we handle non-eligible resources and invalid metadata. [#317](https://github.com/w3c/webappsec/issues/317)
 * Should the `about:` scheme be whitelisted? [#319](https://github.com/w3c/webappsec/issues/319)
