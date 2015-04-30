@@ -10,9 +10,9 @@
 
 ## Outstanding issues
 
-* Should HTTP headers disqualify resources from getting integrity checked? #305
-* Clarify how we handle non-eligible resources and invalid metadata. #317
-* Should the `about:` scheme be whitelisted? #319
+* Should HTTP headers disqualify resources from getting integrity checked? [#305](https://github.com/w3c/webappsec/pull/305)
+* Clarify how we handle non-eligible resources and invalid metadata. [#317](https://github.com/w3c/webappsec/pull/317)
+* Should the `about:` scheme be whitelisted? [#319](https://github.com/w3c/webappsec/pull/319)
 
 ## TODO
 
